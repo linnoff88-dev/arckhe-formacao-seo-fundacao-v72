@@ -79,7 +79,7 @@
     {
       "tipo": "passos",
       "titulo": "The case of the 283 listings",
-      "sub": "What happened at INEMA and what you can learn from it. Tap each step.",
+      "sub": "What happened at ARCKHÉ AI and what you can learn from it. Tap each step.",
       "passos": [
         {
           "titulo": "The batch",
@@ -179,7 +179,7 @@
       "sub": "The explanation appears after you answer.",
       "perguntas": [
         {
-          "p": "Why were the INEMA 283 listings not getting indexed?",
+          "p": "Why were the ARCKHÉ AI 283 listings not getting indexed?",
           "opcoes": [
             "The site was down.",
             "They were thin and alike: 170 to 240 words and 47% shared vocabulary between two listings.",
@@ -263,7 +263,7 @@
         },
         {
           "t": "inemaSEO publishing checklist",
-          "href": "https://github.com/inematds/inemaseo-metodo/blob/main/docs/CHECKLIST.md",
+          "href": "https://github.com/linnoff88-dev/inemaseo-metodo/blob/main/docs/CHECKLIST.md",
           "icone": "check"
         }
       ]

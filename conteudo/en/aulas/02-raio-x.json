@@ -95,7 +95,7 @@
           ],
           "exemplo": {
             "rot": "Where it is",
-            "texto": "github.com/inematds/inemaseo-metodo, tools/ folder."
+            "texto": "github.com/linnoff88-dev/inemaseo-metodo, tools/ folder."
           }
         },
         {
@@ -140,7 +140,7 @@
         {
           "rot": "Terminal · download the method",
           "icone": "git",
-          "conteudo": "git clone https://github.com/inematds/inemaseo-metodo.git\ncd inemaseo-metodo"
+          "conteudo": "git clone https://github.com/linnoff88-dev/inemaseo-metodo.git\ncd inemaseo-metodo"
         },
         {
           "rot": "Terminal · run and save",
@@ -157,8 +157,8 @@
         "selo": "real",
         "abas": [
           {
-            "rot": "Output on www.inema.club",
-            "html": "<p>Excerpt of <code>auditoria.sh</code> run on 10/19/2026 (robots.txt shortened):</p><pre>== Redirecionamentos\n  http://www.inema.club/ -&gt; 308 https://www.inema.club/\n  https://inema.club/ -&gt; 308 https://www.inema.club/\n  https://www.inema.club/ -&gt; 200\n== robots.txt\n  User-Agent: *\n  Allow: /\n  (…)\n== Sitemaps\n  https://www.inema.club/sitemap.xml: 83 URLs, 60 anotações hreflang\n  https://www.inema.club/courses-sitemap.xml: 100 URLs, 0 anotações hreflang\n== llms.txt: 200\n== Páginas\n-- /cursos/  [200]\n   title:     Cursos de inteligência artificial, agentes e automação | INEMA.club\n   canonical: https://www.inema.club/cursos/\n   hreflang:  hrefLang=\"en\" hrefLang=\"es\" hrefLang=\"pt-BR\" hrefLang=\"x-default\"\n   links internos no HTML: 334\n-- /conhecimento/  [200]\n   canonical: https://www.inema.club/conhecimento/\n   hreflang:\n   links internos no HTML: 58</pre>"
+            "rot": "Output on https://linnoff88-dev.github.io/arckhe-formacao-seo-fundacao-v72/arckhe-formacao-seo-fundacao-v72",
+            "html": "<p>Excerpt of <code>auditoria.sh</code> run on 10/19/2026 (robots.txt shortened):</p><pre>== Redirecionamentos\n  http://https://linnoff88-dev.github.io/arckhe-formacao-seo-fundacao-v72/ -&gt; 308 https://linnoff88-dev.github.io/arckhe-formacao-seo-fundacao-v72/\n  https://arckhe/ -&gt; 308 https://linnoff88-dev.github.io/arckhe-formacao-seo-fundacao-v72/\n  https://linnoff88-dev.github.io/arckhe-formacao-seo-fundacao-v72/ -&gt; 200\n== robots.txt\n  User-Agent: *\n  Allow: /\n  (…)\n== Sitemaps\n  https://linnoff88-dev.github.io/arckhe-formacao-seo-fundacao-v72/sitemap.xml: 83 URLs, 60 anotações hreflang\n  https://linnoff88-dev.github.io/arckhe-formacao-seo-fundacao-v72/courses-sitemap.xml: 100 URLs, 0 anotações hreflang\n== llms.txt: 200\n== Páginas\n-- /cursos/  [200]\n   title:     Cursos de inteligência artificial, agentes e automação | ARCKHÉ AI\n   canonical: https://linnoff88-dev.github.io/arckhe-formacao-seo-fundacao-v72/cursos/\n   hreflang:  hrefLang=\"en\" hrefLang=\"es\" hrefLang=\"pt-BR\" hrefLang=\"x-default\"\n   links internos no HTML: 334\n-- /conhecimento/  [200]\n   canonical: https://linnoff88-dev.github.io/arckhe-formacao-seo-fundacao-v72/conhecimento/\n   hreflang:\n   links internos no HTML: 58</pre>"
           },
           {
             "rot": "The case behind it",
@@ -272,17 +272,17 @@
       "links": [
         {
           "t": "auditoria.sh on GitHub",
-          "href": "https://github.com/inematds/inemaseo-metodo/blob/main/tools/auditoria.sh",
+          "href": "https://github.com/linnoff88-dev/inemaseo-metodo/blob/main/tools/auditoria.sh",
           "icone": "terminal"
         },
         {
           "t": "inemaSEO Method: the 10 steps",
-          "href": "https://github.com/inematds/inemaseo-metodo/blob/main/docs/METODO.md",
+          "href": "https://github.com/linnoff88-dev/inemaseo-metodo/blob/main/docs/METODO.md",
           "icone": "lista"
         },
         {
           "t": "WebMCP Readiness: test your site in the browser",
-          "href": "https://webmcp.inema.pro/",
+          "href": "https://webmcp.arckhe.pro/",
           "icone": "lupa"
         }
       ]

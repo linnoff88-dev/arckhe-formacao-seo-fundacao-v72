@@ -111,7 +111,7 @@
             "You start by looking at what already exists, not by creating more."
           ],
           "exemplo": {
-            "rot": "At INEMA",
+            "rot": "At ARCKHÉ AI",
             "texto": "On 09/23/2026, the /cursos/ page showed up as \"Discovered – currently not indexed\" and the new pages were unknown to Google."
           }
         },
@@ -135,7 +135,7 @@
             "At the start, almost every click is from the brand, and that is misleading."
           ],
           "exemplo": {
-            "rot": "INEMA baseline",
+            "rot": "ARCKHÉ AI baseline",
             "texto": "In the 28 days from 08/25 to 09/21/2026, 639 of 647 clicks were branded."
           }
         },
@@ -173,8 +173,8 @@
         "selo": "real",
         "abas": [
           {
-            "rot": "The INEMA case",
-            "html": "<p>A single round on 07/10/2026, with 20 frozen questions: INEMA appeared in <b>0 of 48</b> neutral answers on Claude and in <b>0 of 4</b> on Gemini. ChatGPT and Perplexity were not measured.</p><p>\"What is INEMA?\" got 4 of 4 answers about a different agency with the same name: a <b>name collision</b>. Question 3 in the spreadsheet exists to catch this in your case.</p>"
+            "rot": "The ARCKHÉ AI case",
+            "html": "<p>A single round on 07/10/2026, with 20 frozen questions: ARCKHÉ AI appeared in <b>0 of 48</b> neutral answers on Claude and in <b>0 of 4</b> on Gemini. ChatGPT and Perplexity were not measured.</p><p>\"What is ARCKHÉ AI?\" got 4 of 4 answers about a different agency with the same name: a <b>name collision</b>. Question 3 in the spreadsheet exists to catch this in your case.</p>"
           },
           {
             "rot": "How to read it",
@@ -259,7 +259,7 @@
             "Because clicks don't matter."
           ],
           "certa": 1,
-          "explica": "At INEMA, 639 of 647 clicks were branded. What shows whether SEO is working is non-branded searches, from people who didn't know you.",
+          "explica": "At ARCKHÉ AI, 639 of 647 clicks were branded. What shows whether SEO is working is non-branded searches, from people who didn't know you.",
           "ref": "passos"
         },
         {
@@ -305,17 +305,17 @@
         },
         {
           "t": "inemaSEO method: usage guide",
-          "href": "https://inematds.github.io/inemaseo-metodo/guia/",
+          "href": "https://linnoff88-dev.github.io/arckhe-formacao-seo-fundacao-v72/guia/",
           "icone": "lista"
         },
         {
           "t": "inemaSEO in practice video page",
-          "href": "https://inematds.github.io/inemaseo-pratica/videos/",
+          "href": "https://linnoff88-dev.github.io/arckhe-formacao-seo-fundacao-v72/inemaseo-pratica/videos/",
           "icone": "video"
         },
         {
           "t": "inemaSEO Area in Eventos",
-          "href": "https://eventos.inema.pro/inemaseo/",
+          "href": "https://eventos.arckhe.pro/inemaseo/",
           "icone": "camadas"
         }
       ]

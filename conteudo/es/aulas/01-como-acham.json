@@ -111,7 +111,7 @@
             "Empiezas mirando lo que ya existe, no creando más."
           ],
           "exemplo": {
-            "rot": "En INEMA",
+            "rot": "En ARCKHÉ AI",
             "texto": "El 23/09/2026, la página /cursos/ aparecía como \"Descubierta: actualmente sin indexar\" y las páginas nuevas eran desconocidas para Google."
           }
         },
@@ -135,7 +135,7 @@
             "Al principio, casi todos los clics son de la marca, y eso engaña."
           ],
           "exemplo": {
-            "rot": "Línea base de INEMA",
+            "rot": "Línea base de ARCKHÉ AI",
             "texto": "En los 28 días del 25/08 al 21/09/2026, 639 de 647 clics eran de marca."
           }
         },
@@ -173,8 +173,8 @@
         "selo": "real",
         "abas": [
           {
-            "rot": "El caso de INEMA",
-            "html": "<p>Ronda única el 10/07/2026, con 20 preguntas congeladas: INEMA apareció en <b>0 de 48</b> respuestas neutras en Claude y en <b>0 de 4</b> en Gemini. ChatGPT y Perplexity no se midieron.</p><p>\"¿Qué es INEMA?\" tuvo 4 de 4 respuestas sobre otro organismo con el mismo nombre: <b>colisión de nombre</b>. La pregunta 3 de la planilla existe para detectar esto en tu caso.</p>"
+            "rot": "El caso de ARCKHÉ AI",
+            "html": "<p>Ronda única el 10/07/2026, con 20 preguntas congeladas: ARCKHÉ AI apareció en <b>0 de 48</b> respuestas neutras en Claude y en <b>0 de 4</b> en Gemini. ChatGPT y Perplexity no se midieron.</p><p>\"¿Qué es ARCKHÉ AI?\" tuvo 4 de 4 respuestas sobre otro organismo con el mismo nombre: <b>colisión de nombre</b>. La pregunta 3 de la planilla existe para detectar esto en tu caso.</p>"
           },
           {
             "rot": "Cómo leerlo",
@@ -259,7 +259,7 @@
             "Porque los clics no importan."
           ],
           "certa": 1,
-          "explica": "En INEMA, 639 de 647 clics eran de marca. Lo que muestra si el SEO funciona son las búsquedas sin la marca, de quien no te conocía.",
+          "explica": "En ARCKHÉ AI, 639 de 647 clics eran de marca. Lo que muestra si el SEO funciona son las búsquedas sin la marca, de quien no te conocía.",
           "ref": "passos"
         },
         {
@@ -305,17 +305,17 @@
         },
         {
           "t": "Método inemaSEO: guía de uso",
-          "href": "https://inematds.github.io/inemaseo-metodo/guia/",
+          "href": "https://linnoff88-dev.github.io/arckhe-formacao-seo-fundacao-v72/guia/",
           "icone": "lista"
         },
         {
           "t": "Página del video inemaSEO en la práctica",
-          "href": "https://inematds.github.io/inemaseo-pratica/videos/",
+          "href": "https://linnoff88-dev.github.io/arckhe-formacao-seo-fundacao-v72/inemaseo-pratica/videos/",
           "icone": "video"
         },
         {
           "t": "Área inemaSEO en Eventos",
-          "href": "https://eventos.inema.pro/inemaseo/",
+          "href": "https://eventos.arckhe.pro/inemaseo/",
           "icone": "camadas"
         }
       ]

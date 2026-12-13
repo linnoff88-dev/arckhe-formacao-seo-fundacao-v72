@@ -48,7 +48,7 @@
          "texto": ["Se um cliente cola o seu link no assistente e pede um resumo, é esse robô que lê. Liberar costuma ser o natural para quem vende ou ensina."]},
         {"titulo": "Libero treino?", "sub": "decisão sua",
          "texto": ["Aqui não há resposta certa: é escolha de negócio. Bloquear treino não tira você da busca.", "Anote o motivo no próprio robots.txt, num comentário, para quem vier depois."],
-         "exemplo": {"rot": "No inema.club", "texto": "O robots.txt libera também o ClaudeBot, que é de treino: o INEMA é conteúdo aberto e escolheu liberar."}},
+         "exemplo": {"rot": "No arckhe", "texto": "O robots.txt libera também o ClaudeBot, que é de treino: o ARCKHÉ AI é conteúdo aberto e escolheu liberar."}},
         {"titulo": "A CDN concorda?", "sub": "painel",
          "texto": ["Abra o painel da CDN e procure a configuração de robôs e de IA. Confirme se há bloqueio padrão ligado e em que páginas.", "Se o painel bloqueia o que o robots.txt libera, vale o painel."]}
       ]

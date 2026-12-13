@@ -79,7 +79,7 @@
     {
       "tipo": "passos",
       "titulo": "El caso de las 283 fichas",
-      "sub": "Lo que pasó en INEMA y lo que se aprende. Haz clic en cada etapa.",
+      "sub": "Lo que pasó en ARCKHÉ AI y lo que se aprende. Haz clic en cada etapa.",
       "passos": [
         {
           "titulo": "El lote",
@@ -179,7 +179,7 @@
       "sub": "La explicación aparece después de tu respuesta.",
       "perguntas": [
         {
-          "p": "¿Por qué las 283 fichas de INEMA no se indexaban?",
+          "p": "¿Por qué las 283 fichas de ARCKHÉ AI no se indexaban?",
           "opcoes": [
             "El sitio estaba fuera de línea.",
             "Eran delgadas y parecidas: de 170 a 240 palabras y 47% del vocabulario en común entre dos fichas.",
@@ -263,7 +263,7 @@
         },
         {
           "t": "Checklist de publicación de inemaSEO",
-          "href": "https://github.com/inematds/inemaseo-metodo/blob/main/docs/CHECKLIST.md",
+          "href": "https://github.com/linnoff88-dev/inemaseo-metodo/blob/main/docs/CHECKLIST.md",
           "icone": "check"
         }
       ]

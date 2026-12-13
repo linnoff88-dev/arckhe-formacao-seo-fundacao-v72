@@ -37,7 +37,7 @@ Somas à mão: melhor caminho direto 2+2+2+2 = 8; pelo desvio 1+1+2+2+2 = 8 (nã
 - Vídeo da aula 1 = o publicado (411 s). Ele repete três falas que a régua de 2026 corrige (llms.txt como "mapa para as IAs", robots "senão a IA não cita", 40–60 palavras "formato que a IA cita"); a aula 1 tem um bloco "o que mudou desde o vídeo".
 - `templates/robots.txt` põe ClaudeBot no grupo de busca; ele é de treino (Anthropic). A aula 6 mostra o modelo reorganizado por finalidade e explica a diferença; o repo de origem não muda.
 - FAQPage não aparece neste curso (fica para o curso 2, dizendo que o rich result acabou em 07/05/2026).
-- Saída do `auditoria.sh` contra www.inema.club capturada em 19/10/2026 entra só dentro do bloco `saida` (selo "real"), não como número de caso no texto.
+- Saída do `auditoria.sh` contra https://linnoff88-dev.github.io/arckhe-formacao-seo-fundacao-v72/arckhe-formacao-seo-fundacao-v72 capturada em 19/10/2026 entra só dentro do bloco `saida` (selo "real"), não como número de caso no texto.
 - Ligação ChatGPT–Bing sempre como "estudo da Seer, não declaração da OpenAI".
 - Cloudflare 15/09/2026: TENDENCIAS só leu cobertura; a aula diz "confira no painel do seu site".
 
@@ -50,7 +50,7 @@ Somas à mão: melhor caminho direto 2+2+2+2 = 8; pelo desvio 1+1+2+2+2 = 8 (nã
 - Vídeo só no curso 1 (EN/ES tocam o áudio PT; pendente motor aceitar `mp4_en`/`vtt_en`).
 
 ## Resultado do piloto (19/10/2026)
-- Publicado: https://inematds.github.io/formacao-inemaseo-fundacao-v72/ (+ `en/`, `es/`), todos 200.
+- Publicado: https://linnoff88-dev.github.io/arckhe-formacao-seo-fundacao-v72/ (+ `en/`, `es/`), todos 200.
 - Portão: `validar.py` OK em PT/EN/ES (único link falho: curso 2, ainda não publicado); `conferir-tela.cjs` 27 páginas × 2 larguras OK, simconversa percorrida (máx. 8).
 - Imagens: 10/10 pelo Codex na 1ª tentativa (script sequencial em segundo plano enquanto o conteúdo era escrito); nenhuma reserva flux.
 - Motor 7.5.6: `validar.py` acusava "sobra TODO" em links para `METODO.md`; agora só palavra inteira.
@@ -59,6 +59,6 @@ Somas à mão: melhor caminho direto 2+2+2+2 = 8; pelo desvio 1+1+2+2+2 = 8 (nã
 - Rode o script de imagens em segundo plano logo depois do PLANO.md: 10 imagens levam ~40 min e não bloqueiam a escrita.
 - `i18n/glossario.json`: copie este e acrescente os termos do curso. "alicerce" = groundwork (foundation já é "Fundação" e repetia no título EN).
 - Varredura de sobras PT no ES: "página" e "buscador" são espanhol válido; procure "você", "não", "aula", "também".
-- Ao citar ferramenta/fonte com caso do INEMA: número no texto só da lista "Casos reais"; saída capturada de script fica dentro de `saida` (selo real, com data).
+- Ao citar ferramenta/fonte com caso do ARCKHÉ AI: número no texto só da lista "Casos reais"; saída capturada de script fica dentro de `saida` (selo real, com data).
 - Templates do inemaseo-metodo divergentes da régua (robots.txt com ClaudeBot em "busca", llms.txt como etapa, "40–60 palavras" como técnica de IA): mostre adaptado e diga por quê, sem alterar o repo de origem.
 - `<details>` e outros nomes de tag em texto de quiz/passos viram tag; escreva por extenso ou `&lt;details&gt;` só dentro de `saida.html`.

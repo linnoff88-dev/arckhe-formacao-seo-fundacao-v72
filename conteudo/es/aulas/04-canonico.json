@@ -116,7 +116,7 @@
             "Si una parte del HTML se genera con un script, corrígela en el generador; si no, la corrección desaparece en el próximo build."
           ],
           "exemplo": {
-            "rot": "En INEMA (02/10/2026)",
+            "rot": "En ARCKHÉ AI (02/10/2026)",
             "texto": "El canónico de /conhecimento/ estaba sin www, mientras que el sitemap del portal usaba www. La corrección se hizo en el repositorio y en el generador, con un aviso para no deshacerla."
           }
         }
@@ -148,7 +148,7 @@
         "abas": [
           {
             "rot": "Cómo queda bien",
-            "html": "<p>Redirecciones de www.inema.club en la radiografía del 19/10/2026:</p><pre>http://www.inema.club/ -&gt; 308 https://www.inema.club/\nhttps://inema.club/ -&gt; 308 https://www.inema.club/\nhttps://www.inema.club/ -&gt; 200</pre><p>Las dos variaciones redirigen de forma permanente a la versión con www, que responde 200.</p>"
+            "html": "<p>Redirecciones de https://linnoff88-dev.github.io/arckhe-formacao-seo-fundacao-v72/arckhe-formacao-seo-fundacao-v72 en la radiografía del 19/10/2026:</p><pre>http://https://linnoff88-dev.github.io/arckhe-formacao-seo-fundacao-v72/ -&gt; 308 https://linnoff88-dev.github.io/arckhe-formacao-seo-fundacao-v72/\nhttps://arckhe/ -&gt; 308 https://linnoff88-dev.github.io/arckhe-formacao-seo-fundacao-v72/\nhttps://linnoff88-dev.github.io/arckhe-formacao-seo-fundacao-v72/ -&gt; 200</pre><p>Las dos variaciones redirigen de forma permanente a la versión con www, que responde 200.</p>"
           },
           {
             "rot": "Errores comunes",
@@ -197,7 +197,7 @@
           "cert": true
         },
         {
-          "p": "El /conhecimento/ de INEMA tenía canónico sin www y el sitemap con www. El riesgo era:",
+          "p": "El /conhecimento/ de ARCKHÉ AI tenía canónico sin www y el sitemap con www. El riesgo era:",
           "opcoes": [
             "Ninguno, Google lo entiende.",
             "Que Google elija otra URL como oficial.",
@@ -217,7 +217,7 @@
             "En el robots.txt."
           ],
           "certa": 1,
-          "explica": "Si corriges solo el HTML, el próximo build lo deshace. En el caso de INEMA, se corrigió el generador y se le añadió una advertencia.",
+          "explica": "Si corriges solo el HTML, el próximo build lo deshace. En el caso de ARCKHÉ AI, se corrigió el generador y se le añadió una advertencia.",
           "ref": "passos"
         },
         {
@@ -263,7 +263,7 @@
         },
         {
           "t": "Método inemaSEO, etapa 2: fundación técnica",
-          "href": "https://github.com/inematds/inemaseo-metodo/blob/main/docs/METODO.md",
+          "href": "https://github.com/linnoff88-dev/inemaseo-metodo/blob/main/docs/METODO.md",
           "icone": "lista"
         }
       ]
